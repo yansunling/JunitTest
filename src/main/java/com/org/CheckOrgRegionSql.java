@@ -27,7 +27,7 @@ import java.util.regex.Pattern;
 /** 按机构调整模板只读检查大区，只输出修复 SQL，不执行更新。 */
 public class CheckOrgRegionSql {
     private static final Logger log = LoggerFactory.getLogger(CheckOrgRegionSql.class);
-    private static final String REGION_ID = "3501010205";
+    private static final String REGION_ID = "35010102";
     private static final List<String> ORG_IDS = Arrays.asList(
             "3501010205", "350101020501", "350101020502", "350101020503",
             "35010102050301", "35010102050302", "350101020504", "350101020505",

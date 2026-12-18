@@ -1,23 +1,17 @@
-package com.org;
+package com.org.check;
 
 
-import com.alibaba.fastjson.JSON;
-import com.excel.CJExcelUtil;
-import com.javaBuild.crmx.CreateExcelByReadExcel;
 import com.org.data.OrgData;
 import com.org.util.SwitchUtil;
 import com.yd.utils.common.CollectionUtil;
-import com.yd.utils.common.ExcelReader;
 import com.yd.utils.common.StringUtils;
 import com.yd.utils.datasource.DruidComboPoolDataSource;
 import com.yd.utils.datasource.YDDriverManagerDataSource;
-import lombok.Data;
 import lombok.SneakyThrows;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.io.FileUtils;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.springframework.beans.BeanUtils;
 import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
@@ -28,10 +22,8 @@ import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
 
 import java.io.File;
-import java.io.IOException;
 import java.util.*;
 import java.util.concurrent.*;
-import java.util.stream.Collectors;
 
 
 @Slf4j
